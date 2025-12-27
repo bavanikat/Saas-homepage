@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CORE – Modern SaaS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        /* No-JS Mobile Menu Toggle */
+        #nav-check:checked ~ #menu {
+            display: flex;
+        }
+    </style>
+</head>
+
+<body class="bg-gradient-to-b from-white to-gray-100 text-gray-900 antialiased">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full bg-white/80 backdrop-blur border-b z-50">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            
+            <a href="#" class="text-xl font-extrabold tracking-tight text-blue-600">
+                CORE<span class="text-black">.</span>
+            </a>
+
+            <input type="checkbox" id="nav-check" class="hidden">
+
+            <label for="nav-check" class="md:hidden cursor-pointer p-2">
+                <div class="w-6 h-0.5 bg-black mb-1"></div>
+                <div class="w-6 h-0.5 bg-black mb-1"></div>
+                <div class="w-6 h-0.5 bg-black"></div>
+            </label>
+
+            <div id="menu"
+                class="hidden md:flex absolute md:relative top-16 md:top-0 left-0 w-full md:w-auto
+                bg-white md:bg-transparent flex-col md:flex-row items-center gap-6
+                p-6 md:p-0 border-b md:border-0 font-medium text-sm text-gray-600">
+
+                <a href="#features" class="hover:text-black">Features</a>
+                <a href="#pricing" class="hover:text-black">Pricing</a>
+                <a href="#"
+                    class="bg-black text-white px-4 py-2 rounded-lg hover:opacity-80 transition">
+                    Get Started
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="pt-32 pb-20 px-6 text-center">
+        <div class="max-w-3xl mx-auto">
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tighter leading-none mb-6">
+                Simple tools for <span class="text-blue-600">complex</span> work.
+            </h1>
+
+            <p class="text-lg text-gray-500 mb-8">
+                The fastest way to manage your team’s output.
+                No bloat. No noise. Just pure productivity.
+            </p>
+
+            <div class="flex flex-wrap justify-center gap-4">
+                <button
+                    class="px-6 py-3 bg-black text-white rounded-full font-bold
+                    hover:scale-105 transition-transform duration-200 shadow-lg shadow-gray-200">
+                    Start Free
+                </button>
+
+                <button
+                    class="px-6 py-3 bg-white border border-gray-200 rounded-full font-bold
+                    hover:bg-gray-50 hover:scale-105 transition-transform duration-200">
+                    View Demo
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features (BACKGROUND COLOR CHANGED) -->
+    <section id="features" class="py-24 px-6 bg-blue-100">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
+
+            <div class="p-8 bg-white border border-gray-200 rounded-2xl shadow-md hover:shadow-xl transition">
+                <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl mb-4 flex items-center justify-center text-xl">
+                    ⚡
+                </div>
+                <h3 class="font-bold mb-2 text-lg">Sync</h3>
+                <p class="text-sm text-gray-500">
+                    Your data stays in sync across every device in real-time.
+                </p>
+            </div>
+
+            <div class="p-8 bg-white border border-gray-200 rounded-2xl shadow-md hover:shadow-xl transition">
+                <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-xl mb-4 flex items-center justify-center text-xl">
+                    🔒
+                </div>
+                <h3 class="font-bold mb-2 text-lg">Secure</h3>
+                <p class="text-sm text-gray-500">
+                    End-to-end encryption for all your sensitive information.
+                </p>
+            </div>
+
+            <div class="p-8 bg-white border border-gray-200 rounded-2xl shadow-md hover:shadow-xl transition">
+                <div class="w-12 h-12 bg-emerald-100 text-emerald-600 rounded-xl mb-4 flex items-center justify-center text-xl">
+                    🚀
+                </div>
+                <h3 class="font-bold mb-2 text-lg">Scale</h3>
+                <p class="text-sm text-gray-500">
+                    Built to handle thousands of requests without breaking.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="py-16 px-6 text-center bg-white">
+        <p class="text-sm text-gray-400 mb-4">Trusted by teams at</p>
+        <div class="flex justify-center flex-wrap gap-8 text-gray-500 font-semibold">
+            <span>Google</span>
+            <span>Stripe</span>
+            <span>Notion</span>
+            <span>Slack</span>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-20 bg-gray-900 text-white text-center px-6">
+        <h2 class="text-3xl font-bold mb-6 tracking-tight">
+            Ready to ship?
+        </h2>
+
+        <button
+            class="px-8 py-3 bg-blue-600 rounded-full font-bold
+            hover:bg-blue-500 hover:scale-105 transition">
+            Get started for free
+        </button>
+
+        <p class="mt-6 text-gray-400 text-xs">
+            © 2025 CORE. Built for modern teams.
+        </p>
+    </footer>
+
+</body>
+</html>
